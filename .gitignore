@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Backend generated/runtime data
+backend/data/
+backend/reports/
+backend/crops/
+backend/uploads/
+
+# React Native / Node
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
